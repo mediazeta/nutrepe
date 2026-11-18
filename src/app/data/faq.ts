@@ -8,7 +8,7 @@ export const faqs: FaqItem[] = [
   {
     question: "¿Qué es Nutrepe?",
     answer:
-      "Nutrepe es una plataforma digital de nutrición personalizada que combina un plan de alimentación elaborado y supervisado por un dietista-nutricionista con herramientas digitales y un asistente de inteligencia artificial que te acompaña en tu día a día.",
+      "Nutrepe es una herramienta de apoyo que el dietista-nutricionista utiliza en su trabajo en las consultas. Complementa el seguimiento profesional con recursos digitales y un asistente de inteligencia artificial que te ayuda a llevar a la práctica, en tu día a día, las pautas trabajadas en consulta.",
   },
   {
     question: "¿En qué se diferencia de una dieta convencional?",
