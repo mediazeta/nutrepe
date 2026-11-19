@@ -50,7 +50,12 @@ type RedsysForm = { url?: string; action?: string; Ds_SignatureVersion?: string;
               {{ submitting() ? 'Preparando pago…' : 'Contratar' }} <span aria-hidden="true">→</span>
             </button>
             <p class="text-center text-xs leading-5 text-muted">Pago procesado de forma segura por Redsys. Nutrepe no almacena los datos de tu tarjeta.</p>
-          </form> }
+          </form>
+          <p class="mt-5 text-center text-sm text-muted">
+            ¿Ya tienes una suscripción?
+            <a [routerLink]="['/renovar']" [queryParams]="{plan: selectedPlan()?.code}" class="font-semibold text-forest underline">Renovar</a>
+          </p>
+          }
         </div>
         <aside class="rounded-3xl bg-forest p-6 text-white shadow-sm sm:p-8">
           <p class="text-xs font-bold uppercase tracking-[.18em] text-white/65">Tu plan</p>

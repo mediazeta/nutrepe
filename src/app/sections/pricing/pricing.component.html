@@ -46,6 +46,9 @@
           <app-button (clicked)="start(plan.id)" [variant]="plan.recommended ? 'secondary' : 'primary'" className="mt-7 w-full">
             Empezar con este plan
           </app-button>
+          <a [routerLink]="['/renovar']" [queryParams]="{plan: plan.id}" class="mt-4 block text-center text-sm font-semibold underline decoration-ink/30 underline-offset-4 hover:decoration-current">
+            ¿Ya tienes una suscripción? Renovar
+          </a>
         </div>
       }
     </div>

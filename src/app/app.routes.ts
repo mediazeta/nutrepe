@@ -6,6 +6,7 @@ import { CookiesComponent } from './pages/legal/cookies.component';
 import { TerminosSuscripcionComponent } from './pages/legal/terminos-suscripcion.component';
 import { CheckoutComponent } from './pages/checkout/checkout.component';
 import { PaymentResultComponent } from './pages/payment-result/payment-result.component';
+import { RenewalComponent } from './pages/renewal/renewal.component';
 
 export const routes: Routes = [
   { path: '', component: HomeComponent, title: 'Nutrepe — Nutrición personalizada con IA y seguimiento profesional' },
@@ -14,6 +15,7 @@ export const routes: Routes = [
   { path: 'legal/cookies', component: CookiesComponent, title: 'Política de cookies | Nutrepe' },
   { path: 'legal/terminos-suscripcion', component: TerminosSuscripcionComponent, title: 'Términos y condiciones de contratación | Nutrepe' },
   { path: 'contratar', component: CheckoutComponent, title: 'Contratar un plan | Nutrepe' },
+  { path: 'renovar', component: RenewalComponent, title: 'Renovar suscripción | Nutrepe' },
   { path: 'pago/resultado', component: PaymentResultComponent, title: 'Resultado del pago | Nutrepe' },
   { path: '**', redirectTo: '' },
 ];
