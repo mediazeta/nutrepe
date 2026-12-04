@@ -23,7 +23,9 @@ type PaymentState = { status?: 'pending' | 'paid' | 'failed'; state?: string; me
             <a href="https://play.google.com/store/apps/details?id=com.slg.nutrepe&hl=es_419" target="_blank" rel="noopener noreferrer" aria-label="Descargar Nutrepe en Google Play">
               <img src="/app/google-play-badge.png" alt="Disponible en Google Play" class="h-12 w-auto" />
             </a>
-            <img src="/app/app-store-badge.png" alt="Próximamente en App Store" class="h-12 w-auto" />
+            <a href="https://apps.apple.com/es/app/nutrepe/id6824066845" target="_blank" rel="noopener noreferrer" aria-label="Descargar Nutrepe en el App Store">
+              <img src="/app/app-store-badge.svg" alt="Descargar Nutrepe en el App Store" class="h-12 w-auto" />
+            </a>
           </div>
           <a href="https://app.nutrepe.com" class="mt-6 inline-flex rounded-full bg-forest px-7 py-3.5 text-sm font-bold text-white transition hover:bg-forest-2">Iniciar sesión en Nutrepe <span class="ml-2">→</span></a>
         } @else if (state() === 'pending') {
